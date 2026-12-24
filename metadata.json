@@ -1,0 +1,6 @@
+{
+  "name": "NusaCraft: Benteng Malam",
+  "description": "Game petualangan & survival voxel 3D dengan crafting, membangun markas, pertanian, peternakan, kolam ikan, kota NPC, kuda kendaraan, cuaca dinamis, multiplayer online/offline, dan serangan zombie bermata satu setiap malam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
